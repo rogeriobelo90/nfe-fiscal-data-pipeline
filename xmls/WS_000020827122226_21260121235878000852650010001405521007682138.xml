@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe xmlns="http://www.portalfiscal.inf.br/nfe"><infNFe Id="NFe21260121235878000852650010001405521007682138" versao="4.00"><ide><cUF>21</cUF><cNF>00768213</cNF><natOp>VENDA DE MERCADORIA</natOp><mod>65</mod><serie>1</serie><nNF>140552</nNF><dhEmi>2026-01-01T00:08:15-03:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest><cMunFG>2111201</cMunFG><tpImp>4</tpImp><tpEmis>1</tpEmis><cDV>8</cDV><tpAmb>1</tpAmb><finNFe>1</finNFe><indFinal>1</indFinal><indPres>1</indPres><procEmi>0</procEmi><verProc>02.03.11</verProc></ide><emit><CNPJ>21235878000852</CNPJ><xNome>2F MINIMERCADO LTDA</xNome><enderEmit><xLgr>RUA ESTRADA NOVA TURU VELHA RAPOSA</xLgr><nro>0</nro><xCpl>COND GRAN VILLAGE BOULEVARD</xCpl><xBairro>MIRITIUA</xBairro><cMun>2111201</cMun><xMun>SAO JOSE DE RIBAMAR</xMun><UF>MA</UF><CEP>65110000</CEP><cPais>1058</cPais><xPais>Brasil</xPais><fone>200880942</fone></enderEmit><IE>127882120</IE><CRT>3</CRT></emit><det nItem="1"><prod><cProd>64525</cProd><cEAN>07891962000725</cEAN><xProd>BOLINHO BAUDUCCO BAUN CCHOC 40G</xProd><NCM>19052090</NCM><CEST>0000642</CEST><CFOP>5102</CFOP><uCom>UN</uCom><qCom>1</qCom><vUnCom>2.49</vUnCom><vProd>2.49</vProd><cEANTrib>07891962000725</cEANTrib><uTrib>UN</uTrib><qTrib>1</qTrib><vUnTrib>2.49</vUnTrib><indTot>1</indTot></prod><imposto><vTotTrib>0.55</vTotTrib><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>2.49</vBC><pICMS>23.00</pICMS><vICMS>0.57</vICMS></ICMS00></ICMS><PIS><PISNT><CST>06</CST></PISNT></PIS><COFINS><COFINSNT><CST>06</CST></COFINSNT></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>1.92</vBC><gIBSUF><pIBSUF>0.10</pIBSUF><gDevTrib><vDevTrib>0</vDevTrib></gDevTrib><vIBSUF>0.00</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.00</pIBSMun><gDevTrib><vDevTrib>0</vDevTrib></gDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.00</vIBS><gCBS><pCBS>0.90</pCBS><gDevTrib><vDevTrib>0</vDevTrib></gDevTrib><vCBS>0.02</vCBS></gCBS></gIBSCBS></IBSCBS></imposto><vItem>2.49</vItem></det><total><ICMSTot><vBC>2.49</vBC><vICMS>0.57</vICMS><vICMSDeson>0.00</vICMSDeson><vFCP>0.00</vFCP><vBCST>0.00</vBCST><vST>0.00</vST><vFCPST>0.00</vFCPST><vFCPSTRet>0.00</vFCPSTRet><vProd>2.49</vProd><vFrete>0.00</vFrete><vSeg>0.00</vSeg><vDesc>0.00</vDesc><vII>0.00</vII><vIPI>0.00</vIPI><vIPIDevol>0.00</vIPIDevol><vPIS>0.00</vPIS><vCOFINS>0.00</vCOFINS><vOutro>0.00</vOutro><vNF>2.49</vNF><vTotTrib>0.55</vTotTrib></ICMSTot><IBSCBSTot><vBCIBSCBS>1.92</vBCIBSCBS><gIBS><gIBSUF><vDif>0</vDif><vDevTrib>0</vDevTrib><vIBSUF>0.00</vIBSUF></gIBSUF><gIBSMun><vDif>0</vDif><vDevTrib>0</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.00</vIBS><vCredPres>0</vCredPres><vCredPresCondSus>0</vCredPresCondSus></gIBS><gCBS><vDif>0</vDif><vDevTrib>0</vDevTrib><vCBS>0.02</vCBS><vCredPres>0</vCredPres><vCredPresCondSus>0</vCredPresCondSus></gCBS></IBSCBSTot><vNFTot>2.49</vNFTot></total><transp><modFrete>9</modFrete></transp><pag><detPag><tPag>04</tPag><vPag>2.49</vPag><card><tpIntegra>1</tpIntegra><CNPJ>05577343000137</CNPJ><tBand>02</tBand><cAut>924222</cAut><idTermPag>1</idTermPag></card></detPag></pag></infNFe><infNFeSupl><qrCode><![CDATA[http://nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp?p=21260121235878000852650010001405521007682138|2|1|1|2b0c6de2dfdbd47a8cfa2505a40fc577dcd89117]]></qrCode><urlChave>www.sefaz.ma.gov.br/nfce/consulta</urlChave></infNFeSupl><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#NFe21260121235878000852650010001405521007682138"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>nW9CN7cBsXlsfySOJdahpmehWf8=</DigestValue></Reference></SignedInfo><SignatureValue>VY8KtQ2p/TP2SVd4UKaFt3RFybz5RX71TvWOKBqvfpzPAsS43ZqwUcmKQU5u/1qCR/m24RIPvlVN
+Co8pI9KLASGb+D4Gqgfas/kbeoBVicU+f2j3sHf8KbCe4hKrtxpwH9V06kdRkskFHv4XCN8+YX+g
+BOBNOsw8s78TihJHEfvZgqneRHm1MQQIXHL3RA5Wjq4dUWVEKPjDJGcrUIoZ610QHzoox5MMCeta
+H8LGq0Xbwu2yB0r8NTNdlpzrRPYR1FFZq9/Ss7G5P20iQDiUKAI5xZ23AE7JgPQkeWN2obuXDTqi
+T9CnKs/R9lNJtDNREDwGU2F0SAl2yoVMCGsP8Q==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHOjCCBSKgAwIBAgIITlIlCBg7exgwDQYJKoZIhvcNAQELBQAwWTELMAkGA1UEBhMCQlIxEzAR
+BgNVBAoTCklDUC1CcmFzaWwxFTATBgNVBAsTDEFDIFNPTFVUSSB2NTEeMBwGA1UEAxMVQUMgU09M
+VVRJIE11bHRpcGxhIHY1MB4XDTI1MDgxODEyNTMwMFoXDTI2MDgxODEyNTMwMFowgeIxCzAJBgNV
+BAYTAkJSMRMwEQYDVQQKEwpJQ1AtQnJhc2lsMQswCQYDVQQIEwJNQTERMA8GA1UEBxMIU2FvIEx1
+aXMxHjAcBgNVBAsTFUFDIFNPTFVUSSBNdWx0aXBsYSB2NTEXMBUGA1UECxMOMTIxMDk4ODYwMDAx
+OTUxHDAaBgNVBAsTE0NlcnRpZmljYWRvIERpZ2l0YWwxGjAYBgNVBAsTEUNlcnRpZmljYWRvIFBK
+IEExMSswKQYDVQQDEyIyRiBNSU5JTUVSQ0FETyBMVERBOjIxMjM1ODc4MDAwMTg2MIIBIjANBgkq
+hkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhFi/Jx+25BONDP28vC1uzUj4bxSnaKKDXkt+95N8KYI/
+xGOr52je1BHxq3ByzzMivRy+caUQ/yLLPWaHD5sBJbQpaGUb8EXtW0C0C0uA9d2TYA5OM2/y2F6b
+LueQANOeXK2jSlP5EmIyQ/p3734F0vuGJNmfFXj4yJB7kfFlP3+x3MAd19+oXAIJ2QZgp6IcQP/5
+rn3+GyXZ21bIF98Cns35BAW1xxy+u/TQFimvwiZUOniMRcdSnIA8NTQC2BxX/RkrhiZVvnlFgzCX
+B4AT+y8MCXJze3TPRwcv5TO6YG6bnz+DqTOrvc0kdpQLGK5R0NTm+qi5p4pkVpLURkCTvQIDAQAB
+o4ICejCCAnYwCQYDVR0TBAIwADAfBgNVHSMEGDAWgBTFUu0lgAnfnILIn0fG3bRfMd25sTBUBggr
+BgEFBQcBAQRIMEYwRAYIKwYBBQUHMAKGOGh0dHA6Ly9jY2QuYWNzb2x1dGkuY29tLmJyL2xjci9h
+Yy1zb2x1dGktbXVsdGlwbGEtdjUucDdiMIG1BgNVHREEga0wgaqBGnRndGF0aWFyYXNpbHZhMTRA
+Z21haWwuY29toBgGBWBMAQMCoA8TDVRBVElBUkEgU0lMVkGgGQYFYEwBAwOgEBMOMjEyMzU4Nzgw
+MDAxODagPgYFYEwBAwSgNRMzMjIwNjE5OTIwNzA2OTIwNDMwMjAwMDAwMDAwMDAwMDAwMzYwMDQy
+OTIwMDgwU0VTUE1BoBcGBWBMAQMHoA4TDDAwMDAwMDAwMDAwMDBdBgNVHSAEVjBUMFIGBmBMAQIB
+JjBIMEYGCCsGAQUFBwIBFjpodHRwOi8vY2NkLmFjc29sdXRpLmNvbS5ici9kb2NzL2RwYy1hYy1z
+b2x1dGktbXVsdGlwbGEucGRmMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDCBjAYDVR0f
+BIGEMIGBMD6gPKA6hjhodHRwOi8vY2NkLmFjc29sdXRpLmNvbS5ici9sY3IvYWMtc29sdXRpLW11
+bHRpcGxhLXY1LmNybDA/oD2gO4Y5aHR0cDovL2NjZDIuYWNzb2x1dGkuY29tLmJyL2xjci9hYy1z
+b2x1dGktbXVsdGlwbGEtdjUuY3JsMB0GA1UdDgQWBBSc3EyqMjtuygb94WO9HQF7mTQE6zAOBgNV
+HQ8BAf8EBAMCBeAwDQYJKoZIhvcNAQELBQADggIBABqGHtPrA2mLa7eiwe/YA7fmxdDgFCIhp8WX
+P/Zg05V8PuXjtbMOoecVAkMz1eaMuHhKOCujNZX9Z9xd1osP2irRp1R8zhgzXcC8gYCjhu1D205U
+ZKAz/u0cRI2B/PEhEKDtV/9jKIpFL9XKhJI96tI6LsIVIJrcTSPkLKe7PJkVeOG1ifUX6L7AnfXX
+ZWI8LKwBU5oxIbPc7+KShp4PES+1hgLF5wRxItV6Aw51QUQPfXjOcZjxUnPAEyyQ5gtszTJCFBVf
+meEW4W6hm38NGMixJ4ggEgm/1B0rsF4tHeLadhb/z56B8S80d8HfTMunumnWfuAPWyGFVcWe0I8l
+R3QMgRsF71uvC4p6fSDsg8vXOUu7VTmKoU6/+J4CMBrD2P7SEsCVqBBnv3AuTasWMV0feNXASIdY
+b/nN9D0WHkj4s+mtUY5aLmHSTE+Jg2pPcxAsC644kk84HGoN5tW3o3ABEyjVfQ0hNTdscjjtKoap
+oDYhhp3TT8VOZipgpUHNhUYA7flSzgScbq2uspP6o/vZjYHDhyKXMCLv1utrcsy1sHUJPqnu6Tue
+kqlyFmhebjhafVGK1X5mkdx1wM8c+er0DSl1Z8B+ijdNyNUepb/lIvMwpzGs/qAlwz3VRrpKVwg7
+D05/gIZzwf9wpOliFv4d6LKEbAcdSEOTAP8RvoQI</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe"><infProt><tpAmb>1</tpAmb><verAplic>SVRSnfce2512111137DR</verAplic><chNFe>21260121235878000852650010001405521007682138</chNFe><dhRecbto>2026-01-01T00:08:16-03:00</dhRecbto><nProt>221260000001463</nProt><digVal>nW9CN7cBsXlsfySOJdahpmehWf8=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>
